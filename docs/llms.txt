@@ -32,3 +32,6 @@
 - [Source](https://github.com/airaptr/airaptr.github.io): server code, listing packages, tests
 - [Agent registry](https://kody-w.github.io/RAR/): the open agent registry (RAR)
 - [Privacy](https://airaptr.github.io/privacy.html) and [Terms](https://airaptr.github.io/terms.html)
+
+## Estate (not open yet)
+One short list of what needs a person across every GitHub repo they own, with the reason, and a fix they approve first. Page: https://airaptr.github.io/estate/
