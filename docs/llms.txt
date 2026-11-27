@@ -35,3 +35,6 @@
 
 ## Estate (not open yet)
 One short list of what needs a person across every GitHub repo they own, with the reason, and a fix they approve first. Page: https://airaptr.github.io/estate/
+
+## Wildhaven
+Everything you own, sorted into its own world, with one short list of what needs you and a fix you approve with one yes. Page: https://airaptr.github.io/wildhaven/
