@@ -1,9 +1,9 @@
 # AI Raptr
 
-> AI Raptr is a small felt dinosaur on your iPhone. Talk out loud or type. It remembers what matters to you, and it all stays on your phone. Free. Needs an iPhone with Apple Intelligence switched on. By Wildhaven Homes LLC.
+> AI Raptr is a small felt dinosaur on your iPhone. Talk out loud or type. It remembers what matters to you, and it is kept on your phone and in your own iCloud, not with us. Free. Needs an iPhone with Apple Intelligence switched on. By Wildhaven Homes LLC.
 
 - [Home](https://airaptr.com/): what it does
 - [Help](https://airaptr.com/contact.html): common fixes and contact
-- [Privacy](https://airaptr.com/privacy): what stays on your phone
+- [Privacy](https://airaptr.com/privacy): what is kept on your phone and in your iCloud, and what is sent when you choose
 - [Terms](https://airaptr.com/terms.html)
 - [Brand](https://airaptr.com/brand.html): name, voice, colours, type
